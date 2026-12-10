@@ -114,6 +114,16 @@
       padding-left: 10px;
       border-left: 4px solid var(--gold);
     }
+    .sub-section-title {
+      font-size: 1.08rem;
+      color: var(--accent);
+      margin: 22px 0 12px;
+      padding-left: 10px;
+      border-left: 4px solid var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
     .timeline-item {
       background: var(--card);
       border: 1px solid var(--border);
@@ -210,7 +220,7 @@
     <button type="button" class="tab-btn" data-tab="checklist">🎒 行前清單</button>
   </div>
 
-  <!-- SECTION 1: ITINERARY -->
+  <!-- SECTION 1: ITINERARY (包含該日專屬美食推薦) -->
   <div id="itinerary" class="section active">
     <div class="day-pills">
       <button type="button" class="pill day-pill active" data-day="day0">12/24 (四) 夜衝屏東</button>
@@ -230,11 +240,7 @@
       <div class="timeline-item">
         <span class="time-tag">20:40 - 20:55</span>
         <h3>潮州交流道順路外帶宵夜</h3>
-        <p>下國道 3 號潮州交流道進市區外帶熱食（車程 5～8 分鐘，店家皆只收現金，詳細清單見「美食總表」）。</p>
-        <div class="nav-links">
-          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=午夜快車宵夜店+潮州">📍 午夜快車宵夜</a>
-          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=潮州宵夜">📍 潮州宵夜</a>
-        </div>
+        <p>下國道 3 號潮州交流道進市區外帶熱食（車程 5～8 分鐘，店家皆只收現金，詳細推薦見下方清單）。</p>
       </div>
       <div class="timeline-item">
         <span class="time-tag">21:05 - 21:30</span>
@@ -257,6 +263,34 @@
           <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=枋山品味軒休息站">📍 品味軒休息站</a>
         </div>
       </div>
+
+      <h3 class="sub-section-title">🍽️ 12/24 (四) 沿途美食推薦（潮州宵夜外帶）</h3>
+      <div class="food-grid">
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">午夜快車宵夜店（潮州分店）</span><span class="food-tag">潮州宵夜</span></div>
+            <p class="food-desc">麻辣鍋燒意麵、皮蛋炒泡麵、椒麻豬總匯吐司、鹹酥雞，品項超齊全且附近好臨停。</p>
+            <p class="food-meta">⏰ 營業至 02:00 ｜ 💵 僅收現金</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=午夜快車宵夜店+潮州">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">潮州宵夜</span><span class="food-tag">潮州宵夜</span></div>
+            <p class="food-desc">在地老字號，招牌現烤流沙花生奶酥厚片、起司牛奶炒泡麵，帶去南州邊充電邊吃超療癒。</p>
+            <p class="food-meta">⏰ 營業至 01:00 ｜ 💵 僅收現金</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=潮州宵夜">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">潮州少年雞宵夜（總店）</span><span class="food-tag">潮州宵夜</span></div>
+            <p class="food-desc">主打手工椰香蛋餅、薯餅蛋餅、唐揚雞與手打奶酥厚片，可搭無糖豆漿解膩。</p>
+            <p class="food-meta">⏰ 週四營業至 01:00 ｜ 💵 僅收現金</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=潮州少年雞宵夜">📍 Google Maps 導航</a>
+        </div>
+      </div>
     </div>
 
     <!-- DAY 1 -->
@@ -265,9 +299,10 @@
       <div class="timeline-item">
         <span class="time-tag">07:30</span>
         <h3>起床梳洗・走白天南迴公路</h3>
-        <p>精神飽滿走台 9 線進入台東，中繼可停「大武之心南迴驛」買星巴克、看二樓海景平台。</p>
+        <p>精神飽滿走台 9 線進入台東，中繼可停「大武之心南迴驛」買星巴克、看二樓海景平台；經過太麻里也可順看「星河月映」5 米巨型月球裝置。</p>
         <div class="nav-links">
           <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=大武之心南迴驛">📍 大武之心南迴驛</a>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=太麻里鄉公所">📍 太麻里鄉公所燈區</a>
         </div>
       </div>
       <div class="timeline-item">
@@ -282,7 +317,7 @@
       <div class="timeline-item">
         <span class="time-tag">12:00 - 15:30</span>
         <h3>台東市區午餐 ＆ 午後咖啡廳補眠</h3>
-        <p>午餐可選榕樹下米苔目、阿鋐炸雞或藍蜻蜓，搭配叮哥茶飲（洛神寒天／紅烏龍鮮奶茶）；下午找間有插座的咖啡廳吹冷氣補眠。</p>
+        <p>午餐可選榕樹下米苔目（小滿雨生）、阿鋐炸雞或藍蜻蜓，搭配叮哥茶飲（洛神寒天／紅烏龍鮮奶茶）；下午找間咖啡廳吹冷氣補眠。</p>
       </div>
       <div class="timeline-item">
         <span class="time-tag">16:00 - 17:00</span>
@@ -298,12 +333,12 @@
       </div>
       <div class="timeline-item">
         <span class="time-tag">17:30 - 21:30</span>
-        <h3>聖誕夜晚餐 ＆ 市區三大聖誕燈區巡禮</h3>
-        <p>晚餐可選 Montes 蒙帝斯（需訂位）、回家食間（500盤台菜，需訂位）或逛微光集吃市集小吃；餐後串連<strong>鐵花村慢市集 ➔ 臺東縣政府廣場（「蘋平安安」聖誕樹）➔ 台東客家學堂 ➔ 臺東縣議會（「星願飛羊」聖誕燈會）</strong>。</p>
+        <h3>聖誕夜晚餐 ＆ 市區聖誕燈區巡禮</h3>
+        <p>餐後串連<strong>鐵花村慢市集 / 微光集 / 波浪屋 ➔ 臺東縣政府廣場聖誕樹 ➔ 臺東縣議會聖誕燈區</strong>（週五晚上正氣路觀光夜市亦有營業）。</p>
         <div class="nav-links">
           <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=鐵花村音樂聚落">📍 鐵花村/微光集</a>
-          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=臺東縣政府">📍 縣府聖誕樹</a>
-          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=臺東縣議會">📍 縣議會燈會</a>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=臺東縣政府">📍 臺東縣政府</a>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=台東觀光夜市">📍 正氣路夜市</a>
         </div>
       </div>
       <div class="timeline-item">
@@ -313,6 +348,58 @@
         <div class="nav-links">
           <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=台東娜路彎大酒店">⚡ 娜路彎超充</a>
           <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=臺東海濱公園">📍 臺東海濱公園</a>
+        </div>
+      </div>
+
+      <h3 class="sub-section-title">🍽️ 12/25 (五) 沿途美食推薦（咖啡・午餐・聖誕晚餐・宵夜）</h3>
+      <div class="food-grid">
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">海癒小村咖啡店</span><span class="food-tag">上午咖啡</span></div>
+            <p class="food-desc">華源海灣對面老宅改建，必喝野薑花／土肉桂純露拿鐵配手作點心，海濱公園對面好停車。</p>
+            <p class="food-meta">📍 太麻里華源海灣對面</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=海癒小村咖啡店">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">榕樹下米苔目 / 阿鋐炸雞</span><span class="food-tag">市區午餐</span></div>
+            <p class="food-desc">柴魚香氣米苔目（小滿雨生）或現炸多汁台式炸雞，再配一杯叮哥洛神寒天或寶桑豆花。</p>
+            <p class="food-meta">📍 台東市區</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=榕樹下米苔目+台東">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">Montes 蒙帝斯異國餐廳</span><span class="food-tag">聖誕約會晚餐</span></div>
+            <p class="food-desc">燈光有情調適合情侶約會，推德國豬腳、醬烤美式豬肋排、雙人分享餐與蒜苗五花燉飯。</p>
+            <p class="food-meta">⚠️ 連假務必先透過 LINE (@momtes) 訂位</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Montes+蒙帝斯異國餐廳+台東">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">回家食間－台東拿手菜</span><span class="food-tag">500盤台菜晚餐</span></div>
+            <p class="food-desc">獲選 2026 500 盤！招牌農村冬瓜燜五花肉、香煎黃魚，附設免費停車場對自駕超友善。</p>
+            <p class="food-meta">⚠️ 務必提前訂位 ｜ 🅿️ 附免費停車場</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=回家食間+台東">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">米達艾原味廚房 / 微光集</span><span class="food-tag">鐵花晚餐</span></div>
+            <p class="food-desc">波浪屋六號店馬告雞腿排風味餐＋調酒；或直接逛微光集與正氣路觀光夜市邊走邊吃。</p>
+            <p class="food-meta">⏰ 17:00 開張 ｜ 📍 鐵花新聚落</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=米達艾原味廚房">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">夜有食堂 / 長生塩人 台東</span><span class="food-tag">市區宵夜</span></div>
+            <p class="food-desc">夜有食堂推青椒牛肉炒飯、魚子蛋炒飯（開到 00:00）；長生塩人主打暖胃鹽味拉麵。</p>
+            <p class="food-meta">⏰ 深夜營業 ｜ 📍 台東市區</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=夜有食堂+台東">📍 Google Maps 導航</a>
         </div>
       </div>
     </div>
@@ -358,10 +445,54 @@
       <div class="timeline-item">
         <span class="time-tag">20:30</span>
         <h3>睡前超充補電 ＆ 車宿（Night 3）</h3>
-        <p>開 10 分鐘至「太麻里全聯 Tesla 超充」（22:00 後離峰 NT$6.0/度）充至 85%～90%。泊點可選停回<strong>知本忠義堂廣場</strong>（隔早方便再泡晨湯）或開往台 11 線<strong>加路蘭遊憩區</strong>（聽海浪聲＋水廁乾淨有衛生紙）。</p>
+        <p>開 10 分鐘至「太麻里全聯 Tesla 超充」（22:00 後離峰 NT$6.0/度）充至 85%～90%（亦可順道看金崙車站 150 米星河燈大道）。泊點可選停回<strong>知本忠義堂廣場</strong>（隔早方便再泡晨湯）或開往台 11 線<strong>加路蘭遊憩區</strong>（聽海浪聲＋水廁乾淨有衛生紙）。</p>
         <div class="nav-links">
           <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=台東縣太麻里外環路190號">⚡ 太麻里全聯超充</a>
           <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=加路蘭遊憩區">📍 加路蘭遊憩區</a>
+        </div>
+      </div>
+
+      <h3 class="sub-section-title">🍽️ 12/26 (六) 沿途美食推薦（早午餐・海景咖啡・知本晚餐）</h3>
+      <div class="food-grid">
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">有時有慶 / 晧克早午餐</span><span class="food-tag">市區早午餐</span></div>
+            <p class="food-desc">有時有慶推千層酥皮蛋餅、菜脯蛋漢堡與雲朵豆漿紅茶；晧克早午餐主打舒肥牛排與脆皮漢堡。</p>
+            <p class="food-meta">📍 台東市區</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=有時有慶+台東">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">海玥咖啡廳 / 藍色海灣</span><span class="food-tag">都蘭海景咖啡</span></div>
+            <p class="food-desc">海玥有 180 度海景＋月亮鞦韆、大型免費停車場、可刷卡；藍色海灣有直達沙灘階梯（僅收現金）。</p>
+            <p class="food-meta">📍 台 11 線都蘭段</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=海玥咖啡廳+都蘭">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">東河包子 / 都蘭糖廠點心</span><span class="food-tag">東海岸點心</span></div>
+            <p class="food-desc">台 11 線順路買顆剛出爐肉包、酸菜包，搭配都蘭新東糖廠文創園區散步挖寶。</p>
+            <p class="food-meta">📍 台 11 線東河/都蘭</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=東河包子">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">黑松羊肉爐</span><span class="food-tag">知本晚餐</span></div>
+            <p class="food-desc">知本排隊名店，兩人點小份藥膳羊肉爐配乾麵線、炒山蘇，冬夜泡完湯吃完全身暖呼呼。</p>
+            <p class="food-meta">⏰ 營業至 20:00 (建議 17:30 前到) ｜ 💵 僅收現金</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=知本黑松羊肉爐">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">岸站咖啡 / 猴區廚房</span><span class="food-tag">知本晚餐</span></div>
+            <p class="food-desc">岸站咖啡推鮮蝦/松露燉飯與紅烏龍披薩（附停車場、僅收現金）；猴區廚房主打脆皮烘烤雞（需訂位）。</p>
+            <p class="food-meta">🅿️ 皆附設免費停車場 ｜ 📍 知本溫泉區</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=岸站咖啡+知本">📍 Google Maps 導航</a>
         </div>
       </div>
     </div>
@@ -373,10 +504,6 @@
         <span class="time-tag">07:30 - 10:00</span>
         <h3>太平洋日出 ＆ 在地傳統早餐</h3>
         <p>若睡加路蘭，拉開車簾直接看日出；整理車內床鋪後回市區吃「明奎早餐店」（法式吐司）或「早點大王」（燒餅油條）。</p>
-        <div class="nav-links">
-          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=明奎早餐店+台東">📍 明奎早餐店</a>
-          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=早點大王+台東">📍 早點大王</a>
-        </div>
       </div>
       <div class="timeline-item">
         <span class="time-tag">10:30 - 12:30</span>
@@ -388,10 +515,38 @@
         <h3>走南迴北返台中太平</h3>
         <p>趁週日下午連假最大波車潮前上台 9 線走南迴接國道 3 號；中途可在太麻里超充或回程順路停<strong>全國特急電南州站</strong>（週日全天同享 <span class="highlight">NT$5.9/度</span>）補電 15 分鐘兼上廁所，晚間輕鬆返抵太平。</p>
       </div>
+
+      <h3 class="sub-section-title">🍽️ 12/27 (日) 沿途美食推薦（傳統早餐・返程午餐）</h3>
+      <div class="food-grid">
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">明奎早餐店 / 早點大王</span><span class="food-tag">市區傳統早餐</span></div>
+            <p class="food-desc">台東在地超人氣老店，明奎必點煉乳法式吐司；早點大王推薦現烤燒餅油條配豆漿。</p>
+            <p class="food-meta">📍 台東市區 ｜ 💵 僅收現金</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=明奎早餐店+台東">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">客來吃樂 / 林家臭豆腐</span><span class="food-tag">返程前午餐</span></div>
+            <p class="food-desc">客來吃樂推大腸蚵仔麵線配綠豆蒜「一鹹一甜」組合；正氣路林家臭豆腐外酥內嫩配泡菜。</p>
+            <p class="food-meta">📍 台東市區正氣路/新生路</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=客來吃樂+台東">📍 Google Maps 導航</a>
+        </div>
+        <div class="food-card">
+          <div>
+            <div class="food-header"><span class="food-name">鼎倫牛肉麵（金崙車站旁）</span><span class="food-tag">南迴回程午餐</span></div>
+            <p class="food-desc">若中午直接出發走南迴，可順停太麻里金崙吃碗紅燒牛肉麵配特製辣榨菜與滷味再北上。</p>
+            <p class="food-meta">⏰ 11:00–14:15 ｜ 📍 台東太麻里金崙</p>
+          </div>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=鼎倫牛肉麵">📍 Google Maps 導航</a>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- SECTION 2: FOOD LIST -->
+  <!-- SECTION 2: FOOD LIST (全行程總覽與篩選) -->
   <div id="food" class="section">
     <div class="day-pills">
       <button type="button" class="pill food-pill active" data-cat="all">全部餐期</button>
@@ -490,6 +645,15 @@
           <p class="food-meta">📍 台 11 線東河/都蘭</p>
         </div>
         <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=東河包子">📍 Google Maps 導航</a>
+      </div>
+
+      <div class="food-card" data-cat="lunch">
+        <div>
+          <div class="food-header"><span class="food-name">客來吃樂 / 鼎倫牛肉麵</span><span class="food-tag">12/27 返程午餐</span></div>
+          <p class="food-desc">市區吃麵線糊配綠豆蒜，或順路到金崙車站旁吃鼎倫紅燒牛肉麵配辣榨菜再走南迴。</p>
+          <p class="food-meta">📍 台東市區 / 太麻里金崙</p>
+        </div>
+        <a class="map-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=鼎倫牛肉麵">📍 Google Maps 導航</a>
       </div>
 
       <div class="food-card" data-cat="dinner">
@@ -611,7 +775,7 @@
       });
     });
 
-    // 美食篩選
+    // 美食總表篩選
     document.querySelectorAll('.food-pill').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var cat = this.getAttribute('data-cat');
@@ -619,7 +783,7 @@
           p.classList.remove('active');
         });
         this.classList.add('active');
-        document.querySelectorAll('.food-card').forEach(function (card) {
+        document.querySelectorAll('#foodGrid .food-card').forEach(function (card) {
           card.style.display = (cat === 'all' || card.getAttribute('data-cat') === cat) ? 'flex' : 'none';
         });
       });
