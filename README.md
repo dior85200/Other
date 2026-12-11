@@ -735,7 +735,8 @@
       background-repeat:no-repeat;
       background-attachment:fixed;
     }
-    .scenery-layer .moon, .scenery-layer .xmas-horizon-svg { display:none; }
+    .scenery-layer .moon { opacity:.72; }
+    .scenery-layer .xmas-horizon-svg { opacity:.78; }
     .scenery-layer .starfield { opacity:.32; }
     header {
       background:linear-gradient(180deg,rgba(3,10,20,.82),rgba(3,10,20,.36));
@@ -768,9 +769,7 @@
     }
     body {
       background-color:#101d2d;
-      background-image:
-        radial-gradient(ellipse at 50% 0%,rgba(55,103,135,.48),transparent 48%),
-        linear-gradient(160deg,#14283b 0%,#101e30 55%,#0b1726 100%) !important;
+      /* 保留前一版已內嵌的台東聖誕海岸夜景底圖 */
       color:#fffdf7;
     }
     header { background:linear-gradient(180deg,rgba(15,32,49,.97),rgba(19,39,58,.86)); }
