@@ -369,6 +369,17 @@
     .day-group { display: none; }
     .day-group.active { display: block; }
 
+    .daily-map-links {
+      margin: 0 0 16px;
+      padding: 12px 15px;
+      border: 1px solid var(--card-border-subtle);
+      border-radius: 13px;
+      background: var(--card-soft);
+    }
+    .daily-map-links strong { color: var(--gold); font-size: 0.92rem; }
+    .daily-map-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 5px; }
+    .daily-map-links small { color: var(--text-muted); font-size: 0.76rem; }
+
     .timeline {
       position: relative;
       padding-left: 18px;
@@ -777,6 +788,13 @@
           <h2>Day 0｜12/24 (四) 平安夜南下・潮州宵夜與離峰快充</h2>
           <p>Night 1 車宿：枋寮漁港停車場（首選）／ 品味軒休息站（備案）</p>
         </div>
+        <div class="daily-map-links">
+          <strong>📍 Google Maps 每日開車路線</strong>
+          <div class="daily-map-actions">
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80&amp;destination=%E6%9E%8B%E5%AF%AE%E6%BC%81%E6%B8%AF%E5%81%9C%E8%BB%8A%E5%A0%B4&amp;waypoints=%E6%BD%AE%E5%B7%9E%E5%B0%91%E5%B9%B4%E9%9B%9E%E5%AE%B5%E5%A4%9C%7C%E5%85%A8%E5%9C%8B%E7%89%B9%E6%80%A5%E9%9B%BB%20%E5%8D%97%E5%B7%9E%E7%AB%99">台中太平 → 枋寮漁港 ↗</a>
+          </div>
+          <small>路線採用主要行程，備案可使用下方各景點地圖連結。</small>
+        </div>
         <div class="timeline">
           <article class="stop-card" data-stop-id="d0-1">
             <div class="stop-top"><span class="time-badge">18:30</span><span class="spot-type">出發</span></div>
@@ -826,6 +844,15 @@
         <div class="chapter-header">
           <h2>Day 1｜12/25 (五) 聖誕節・白天南迴看海與市區燈會夜</h2>
           <p>Night 2 車宿：臺東海濱公園（向陽樹前靠海側）／ 卑南利嘉林道入口</p>
+        </div>
+        <div class="daily-map-links">
+          <strong>📍 Google Maps 每日開車路線</strong>
+          <div class="daily-map-actions">
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E6%9E%8B%E5%AF%AE%E6%BC%81%E6%B8%AF%E5%81%9C%E8%BB%8A%E5%A0%B4&amp;destination=%E6%B5%B7%E7%99%92%E5%B0%8F%E6%9D%91%E5%92%96%E5%95%A1%E5%BA%97&amp;waypoints=%E5%A4%A7%E6%AD%A6%E4%B9%8B%E5%BF%83%E5%8D%97%E8%BF%B4%E9%A9%9B%7C%E6%98%9F%E6%B2%B3%E6%9C%88%E6%98%A0%20%E5%A4%AA%E9%BA%BB%E9%87%8C%7C%E8%8F%AF%E6%BA%90%E6%B5%B7%E7%81%A3">枋寮 → 華源海灣 ↗</a>
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E6%B5%B7%E7%99%92%E5%B0%8F%E6%9D%91%E5%92%96%E5%95%A1%E5%BA%97&amp;destination=%E8%87%BA%E6%9D%B1%E7%B8%A3%E8%AD%B0%E6%9C%83&amp;waypoints=%E7%9C%9F%E5%96%84%E5%B1%85%E6%B0%91%E5%AE%BF%20%E5%8F%B0%E6%9D%B1%7C%E9%90%B5%E8%8A%B1%E6%96%B0%E8%81%9A%E8%90%BD%7C%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C">華源 → 台東市區 ↗</a>
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E8%87%BA%E6%9D%B1%E7%B8%A3%E8%AD%B0%E6%9C%83&amp;destination=%E8%87%BA%E6%9D%B1%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92&amp;waypoints=%E5%A8%9C%E8%B7%AF%E5%BD%8E%E5%A4%A7%E9%85%92%E5%BA%97%20Tesla%20%E8%B6%85%E5%85%85">市區 → 補電與車宿 ↗</a>
+          </div>
+          <small>路線採用主要行程，備案可使用下方各景點地圖連結。</small>
         </div>
         <div class="timeline">
           <article class="stop-card" data-stop-id="d1-1">
@@ -895,6 +922,15 @@
           <h2>Day 2｜12/26 (六) 台 11 線海景咖啡・知本溫泉暖湯夜</h2>
           <p>Night 3 車宿：知本忠義堂廣場 ／ 加路蘭遊憩區</p>
         </div>
+        <div class="daily-map-links">
+          <strong>📍 Google Maps 每日開車路線</strong>
+          <div class="daily-map-actions">
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E8%87%BA%E6%9D%B1%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92&amp;destination=%E9%83%BD%E8%98%AD%E6%96%B0%E6%9D%B1%E7%B3%96%E5%BB%A0&amp;waypoints=%E6%9C%89%E6%99%82%E6%9C%89%E6%85%B6%20%E5%8F%B0%E6%9D%B1%7C%E5%8A%A0%E8%B7%AF%E8%98%AD%E9%81%8A%E6%86%A9%E5%8D%80%7C%E6%B5%B7%E7%8E%A5%E5%92%96%E5%95%A1%E5%BB%B3">市區 → 都蘭 ↗</a>
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E9%83%BD%E8%98%AD%E6%96%B0%E6%9D%B1%E7%B3%96%E5%BB%A0&amp;destination=%E7%9F%A5%E6%9C%AC%E5%BF%A0%E7%BE%A9%E5%A0%82&amp;waypoints=%E7%9F%A5%E6%9C%AC%E9%BB%91%E6%9D%BE%E7%BE%8A%E8%82%89%E7%88%90">都蘭 → 知本 ↗</a>
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E7%9F%A5%E6%9C%AC%E5%BF%A0%E7%BE%A9%E5%A0%82&amp;destination=%E5%A4%AA%E9%BA%BB%E9%87%8C%E5%85%A8%E8%81%AF%20Tesla%20%E8%B6%85%E5%85%85">知本 → 太麻里補電 ↗</a>
+          </div>
+          <small>路線採用主要行程，備案可使用下方各景點地圖連結。</small>
+        </div>
         <div class="timeline">
           <article class="stop-card" data-stop-id="d2-1">
             <div class="stop-top"><span class="time-badge">08:30 – 10:00</span><span class="spot-type">早午餐</span></div>
@@ -944,6 +980,14 @@
         <div class="chapter-header">
           <h2>Day 3｜12/27 (日) 太平洋日出・伴手禮採買與滿電歸途</h2>
           <p>下午 13:00 錯峰走南迴北返台中太平</p>
+        </div>
+        <div class="daily-map-links">
+          <strong>📍 Google Maps 每日開車路線</strong>
+          <div class="daily-map-actions">
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E5%8A%A0%E8%B7%AF%E8%98%AD%E9%81%8A%E6%86%A9%E5%8D%80&amp;destination=%E6%A5%8A%E8%A8%98%E5%AE%B6%E5%82%B3%E5%9C%B0%E7%93%9C%E9%85%A5%20%E5%8F%B0%E6%9D%B1&amp;waypoints=%E5%8F%B0%E6%9D%B1%E6%98%8E%E5%A5%8E%E6%97%A9%E9%A4%90%E5%BA%97%7C%E9%99%B3%E8%A8%98%E9%BA%BB%E7%B3%AC%20%E5%8F%B0%E6%9D%B1">加路蘭 → 市區採買 ↗</a>
+            <a class="nav-link-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=%E5%8F%B0%E6%9D%B1%E5%B8%82&amp;destination=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80&amp;waypoints=%E9%BC%8E%E5%80%AB%E7%89%9B%E8%82%89%E9%BA%B5%20%E9%87%91%E5%B4%99%7C%E5%85%A8%E5%9C%8B%E7%89%B9%E6%80%A5%E9%9B%BB%20%E5%8D%97%E5%B7%9E%E7%AB%99">台東 → 台中太平 ↗</a>
+          </div>
+          <small>路線採用主要行程，備案可使用下方各景點地圖連結。</small>
         </div>
         <div class="timeline">
           <article class="stop-card" data-stop-id="d3-1">
